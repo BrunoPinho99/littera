@@ -104,19 +104,28 @@ export const correctEssayDemo = async (
   const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
   const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
-  const res = await fetch(`${supabaseUrl}/functions/v1/correct-essay`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'apikey': supabaseAnonKey,
-      'Authorization': `Bearer ${supabaseAnonKey}`,
-    },
-    body: JSON.stringify({
-      topicTitle,
-      input,
-      demo_mode: true,
-    }),
-  });
+  if (!supabaseUrl || !supabaseAnonKey) {
+    throw new Error('Configuração de IA/Supabase ausente neste ambiente (VITE_SUPABASE_URL / VITE_GEMINI_API_KEY).');
+  }
+
+  let res: Response;
+  try {
+    res = await fetch(`${supabaseUrl}/functions/v1/correct-essay`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'apikey': supabaseAnonKey,
+        'Authorization': `Bearer ${supabaseAnonKey}`,
+      },
+      body: JSON.stringify({
+        topicTitle,
+        input,
+        demo_mode: true,
+      }),
+    });
+  } catch (err: any) {
+    throw new Error(`Falha de conexão com o servidor de correção (${err?.message || 'Failed to fetch'}).`);
+  }
 
   const rawText = await res.text();
   let data: any = null;
