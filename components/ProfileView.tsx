@@ -865,7 +865,7 @@ const ProfileView: React.FC<ProfileViewProps> = ({ user: initialUser }) => {
               </h3>
               <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed font-medium">
                 Ao cancelar, sua instituição continuará com acesso até o encerramento do ciclo pago atual. Após essa data,
-                as correções por inteligência artificial e os relatórios pedagógicos ficarão suspensos.
+                as correções e os relatórios pedagógicos ficarão suspensos.
               </p>
             </div>
 

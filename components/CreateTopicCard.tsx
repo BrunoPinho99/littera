@@ -64,7 +64,7 @@ const CreateTopicCard: React.FC<CreateTopicCardProps> = ({ onTopicGenerated }) =
               Crie seu Próprio Tema
             </h3>
             <p className="text-sm sm:text-base text-gray-500 dark:text-gray-400 max-w-lg mx-auto leading-relaxed">
-              Digite um assunto (ex: "Tecnologia e Saúde") e nossa IA criará um tema completo estilo ENEM para você.
+              Digite um assunto (ex: "Tecnologia e Saúde") e o Littera criará um tema completo estilo ENEM para você.
             </p>
           </div>
 

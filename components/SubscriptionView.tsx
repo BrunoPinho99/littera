@@ -32,7 +32,7 @@ const plans: Plan[] = [
     features: [
       '3 correções por mês',
       'Temas semanais',
-      'Feedback básico IA',
+      'Feedback básico',
       'Acesso ao ranking',
     ],
   },
@@ -149,7 +149,7 @@ const SubscriptionView: React.FC<SubscriptionViewProps> = ({
         </h1>
         <p className="text-body-lg text-on-surface-variant max-w-2xl mx-auto">
           Invista no futuro da sua escola. Escolha o plano que melhor se adapta à sua necessidade
-          e libere o poder da correção por IA.
+          e libere a correção completa.
         </p>
       </div>
 

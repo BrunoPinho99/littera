@@ -86,7 +86,7 @@ export const LegalContent: React.FC<LegalContentProps> = ({
           }`}
         >
           <span className="material-icons-outlined text-base">lock</span>
-          Segurança da IA & Não-Treinamento
+          Segurança & Sigilo
         </button>
       </div>
 
@@ -103,7 +103,7 @@ export const LegalContent: React.FC<LegalContentProps> = ({
             <section className="space-y-3">
               <h3 className="text-lg font-black text-gray-900 dark:text-white font-display">1. Objeto e Licença de Uso</h3>
               <p>
-                Estes Termos de Uso regulam o fornecimento da plataforma de inteligência artificial especializada na avaliação, leitura manuscrita (OCR) e devolutivas pedagógicas de redações no padrão oficial do Exame Nacional do Ensino Médio (ENEM). A licença concedida à Instituição de Ensino é temporária, não exclusiva e intransferível, vinculada à vigência da assinatura ativa no gateway de pagamentos.
+                Estes Termos de Uso regulam o fornecimento da plataforma especializada na avaliação, leitura manuscrita (OCR) e devolutivas pedagógicas de redações no padrão oficial do Exame Nacional do Ensino Médio (ENEM). A licença concedida à Instituição de Ensino é temporária, não exclusiva e intransferível, vinculada à vigência da assinatura ativa no gateway de pagamentos.
               </p>
             </section>
 
@@ -213,20 +213,20 @@ export const LegalContent: React.FC<LegalContentProps> = ({
         {activeTab === 'seguranca' && (
           <div className="space-y-6 max-w-4xl animate-fade-in">
             <div className="bg-blue-50 dark:bg-blue-950/20 p-4 rounded-xl border border-blue-200 dark:border-blue-800 text-xs text-blue-800 dark:text-blue-300 font-medium">
-              🛡️ <strong>Garantia de Não-Treinamento (Zero Data Retention for Training):</strong> As fotos e os textos dos seus alunos NUNCA treinam modelos públicos de terceiros.
+              🛡️ <strong>Garantia de Sigilo:</strong> As fotos e os textos dos seus alunos NUNCA são usados por terceiros.
             </div>
 
             <section className="space-y-3">
-              <h3 className="text-lg font-black text-gray-900 dark:text-white font-display">1. Política Estrita da API de Inteligência Artificial</h3>
+              <h3 className="text-lg font-black text-gray-900 dark:text-white font-display">1. Política Estrita de Processamento de Dados</h3>
               <p>
-                O processamento das redações do Littera é realizado através da interface comercial corporativa oficial do <strong>Google Gemini API (Vertex AI / Paid Tier)</strong>. Nos termos de serviço corporativos desta API:
+                O processamento das redações do Littera é realizado em infraestrutura de nuvem corporativa do <strong>Google Cloud</strong>, sob contrato comercial. Nos termos desse contrato:
               </p>
               <ul className="list-disc pl-5 space-y-2">
                 <li>
-                  <strong>Sem uso para treino:</strong> Os dados de entrada (fotos, transcrições e textos) e saída (notas e devolutivas) <em>não são utilizados para treinar, retreinar ou aprimorar os modelos fundacionais de IA do Google</em>.
+                  <strong>Sem uso secundário:</strong> Os dados de entrada (fotos, transcrições e textos) e saída (notas e devolutivas) <em>não são utilizados pelo provedor para nenhuma outra finalidade</em>.
                 </li>
                 <li>
-                  <strong>Processamento Efêmero:</strong> O payload da imagem é processado em tempo de execução via túnel TLS 1.3 criptografado e descartado da memória da IA imediatamente após a geração do JSON de competências.
+                  <strong>Processamento Efêmero:</strong> O payload da imagem é processado em tempo de execução via túnel TLS 1.3 criptografado e descartado da memória imediatamente após a geração da avaliação.
                 </li>
                 <li>
                   <strong>Propriedade Intelectual:</strong> A autoria, direitos autorais e propriedade moral dos textos pertencem exclusivamente ao estudante autor e à instituição de ensino.
@@ -237,7 +237,7 @@ export const LegalContent: React.FC<LegalContentProps> = ({
             <section className="space-y-3">
               <h3 className="text-lg font-black text-gray-900 dark:text-white font-display">2. Não Exposição de Informações Sensíveis da Escola</h3>
               <p>
-                Caso um aluno escreva involuntariamente dados confidenciais na folha de redação (ex.: telefone, endereço pessoal ou comentários particulares), o pipeline de IA avalia apenas o conteúdo gramatical e argumentativo conforme os critérios objetivos do ENEM. Tais dados não são indexados, não são categorizados e não constam em nenhum relatório público.
+                Caso um aluno escreva involuntariamente dados confidenciais na folha de redação (ex.: telefone, endereço pessoal ou comentários particulares), o sistema avalia apenas o conteúdo gramatical e argumentativo conforme os critérios objetivos do ENEM. Tais dados não são indexados, não são categorizados e não constam em nenhum relatório público.
               </p>
             </section>
 

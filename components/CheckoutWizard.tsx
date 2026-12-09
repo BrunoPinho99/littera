@@ -576,7 +576,7 @@ const CheckoutWizard: React.FC<{ onBack: () => void; onLogin: () => void }> = ({
                     >
                       Adequação à LGPD (Dados de Menores)
                     </button>
-                    , ciente de que as redações dos alunos nunca são utilizadas para treino de modelos de IA de terceiros.
+                    , ciente de que as redações dos alunos nunca são compartilhadas ou utilizadas por terceiros para outras finalidades.
                   </label>
                 </div>
                 {(errors as any).acceptTerms?.message && (

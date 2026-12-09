@@ -284,13 +284,13 @@ const AcceptInviteView: React.FC = () => {
             <p className="text-xl opacity-75 leading-relaxed font-medium max-w-md">
               {inviteMeta
                 ? `${inviteMeta.schoolName} te convidou para fazer parte da plataforma de correção inteligente de redações.`
-                : 'Crie sua senha para acessar a plataforma de correção de redações com I.A.'}
+                : 'Crie sua senha para acessar a plataforma de correção de redações.'}
             </p>
 
             {/* Feature bullets */}
             <div className="space-y-3 pt-4">
               {[
-                { icon: 'auto_awesome', text: 'Correção inteligente com I.A.' },
+                { icon: 'auto_awesome', text: 'Correção detalhada no padrão ENEM' },
                 { icon: 'insights', text: 'Evolução mês a mês' },
                 { icon: 'emoji_events', text: 'Ranking da turma' },
               ].map(({ icon, text }) => (

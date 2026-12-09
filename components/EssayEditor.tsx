@@ -298,7 +298,7 @@ const EssayEditor: React.FC<EssayEditorProps> = ({
               <div className="flex-1 min-w-0">
                 <p className="text-sm font-bold text-emerald-800 dark:text-emerald-300">Foto carregada com sucesso!</p>
                 <p className="text-xs text-emerald-600 dark:text-emerald-400/80 truncate">
-                  {imageFile?.name || 'imagem.jpg'} • {compressedSizeKB ? `${compressedSizeKB} KB • Otimizada para leitura IA` : (imageFile ? `${(imageFile.size / 1024).toFixed(0)} KB` : '')}
+                  {imageFile?.name || 'imagem.jpg'} • {compressedSizeKB ? `${compressedSizeKB} KB • Otimizada para leitura` : (imageFile ? `${(imageFile.size / 1024).toFixed(0)} KB` : '')}
                 </p>
               </div>
               <div className="flex items-center gap-2 shrink-0">
@@ -412,7 +412,7 @@ const EssayEditor: React.FC<EssayEditorProps> = ({
             />
 
             <p className="text-gray-500 mt-2 mb-8 text-sm font-medium">
-              Nossa Inteligência Artificial está analisando cada critério com precisão
+              Estamos analisando cada critério com precisão
             </p>
 
             {/* Progress Bar */}

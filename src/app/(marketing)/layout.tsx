@@ -12,7 +12,7 @@ export interface MarketingLayoutProps {
 export const MarketingLayout: React.FC<MarketingLayoutProps> = ({ children }) => {
   useEffect(() => {
     if (typeof document === 'undefined') return;
-    document.title = 'Littera — Correção de redação ENEM com IA para escolas';
+    document.title = 'Littera — Correção de redação ENEM para escolas';
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute(

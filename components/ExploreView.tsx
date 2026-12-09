@@ -82,7 +82,7 @@ const ExploreView: React.FC<ExploreViewProps> = ({ onSelectTopic }) => {
             </span>
             <input
               type="text"
-              placeholder="Buscar tema (ex: 'Inteligência Artificial', 'Fome', 'Amazônia')..."
+              placeholder="Buscar tema (ex: 'Tecnologia', 'Fome', 'Amazônia')..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="w-full pl-11 sm:pl-13 pr-4 sm:pr-6 py-2.5 sm:py-3.5 rounded-xl sm:rounded-2xl bg-slate-100/80 dark:bg-slate-800/80 border-transparent focus:bg-white dark:focus:bg-slate-900 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 text-slate-900 dark:text-white font-semibold transition-all outline-none text-xs sm:text-sm tracking-wide"

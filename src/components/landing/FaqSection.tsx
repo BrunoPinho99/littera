@@ -14,7 +14,7 @@ const FAQ_ITEMS: FaqEntry[] = [
   {
     question: 'Como o Littera corrige uma redação?',
     answer:
-      'A IA lê o texto inteiro e dá uma nota de 0 a 200 em cada uma das 5 competências do ENEM. A devolutiva chega em segundos, com o trecho que justifica cada nota e o que fazer para subir.',
+      'O Littera lê o texto inteiro e dá uma nota de 0 a 200 em cada uma das 5 competências do ENEM. A devolutiva chega em segundos, com o trecho que justifica cada nota e o que fazer para subir.',
   },
   {
     question: 'A nota é confiável como a de um corretor humano?',

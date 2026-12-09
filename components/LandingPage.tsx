@@ -248,7 +248,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ onDemoClick: _onDemoClick, on
                                 { icon: 'bolt', text: 'Correção completa em segundos — nas 5 competências do ENEM.', color: '#004ac6' },
                                 { icon: 'verified', text: 'Padronização absoluta: a mesma régua para 10 ou 10.000 alunos.', color: '#004ac6' },
                                 { icon: 'insights', text: 'Dashboard de evolução em tempo real para aluno, professor e escola.', color: '#004ac6' },
-                                { icon: 'school', text: 'Seu corpo docente foca no ensino. A IA foca na correção.', color: '#004ac6' },
+                                { icon: 'school', text: 'Seu corpo docente foca no ensino. O Littera foca na correção.', color: '#004ac6' },
                             ].map((item, i) => (
                                 <div key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: 14, marginBottom: i < 3 ? 20 : 0, position: 'relative' }}>
                                     <span className="material-icons-outlined" style={{ color: item.color, fontSize: 20, marginTop: 2 }}>{item.icon}</span>
@@ -363,7 +363,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ onDemoClick: _onDemoClick, on
                             { step: '01', title: 'Contratação', desc: 'Flexível por volume de alunos. Sem surpresas.', icon: 'handshake' },
                             { step: '02', title: 'Onboarding', desc: 'Cadastro da escola e importação de alunos em 1 dia.', icon: 'cloud_upload' },
                             { step: '03', title: 'Ativação', desc: 'Professores e coordenadores treinados em 30 minutos.', icon: 'play_circle' },
-                            { step: '04', title: 'Resultados', desc: 'Primeira redação corrigida pela IA no mesmo dia.', icon: 'emoji_events' },
+                            { step: '04', title: 'Resultados', desc: 'Primeira redação corrigida no mesmo dia.', icon: 'emoji_events' },
                         ].map((item, i) => (
                             <div key={i} className={`sl-reveal sl-d${i + 1}`} style={{ textAlign: 'center' }}>
                                 <div style={{

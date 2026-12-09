@@ -283,8 +283,8 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
     } catch (err: any) {
       showToast(
         'error',
-        'Erro na Correção com IA',
-        err?.message || 'Não foi possível validar e corrigir a redação. Verifique se as variáveis do Supabase/IA estão configuradas no .env.'
+        'Erro na Correção',
+        err?.message || 'Não foi possível validar e corrigir a redação. Tente novamente em instantes.'
       );
     } finally {
       setIsCorrectingEssay(false);
@@ -739,7 +739,7 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
         baseText: result.baseText
       }));
     } catch (_error) {
-      alert("Erro ao gerar tema com IA. Tente novamente.");
+      alert("Erro ao gerar tema. Tente novamente.");
     } finally {
       setIsGeneratingAI(false);
     }
@@ -1700,7 +1700,7 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
                     </div>
 
                     <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-                      Sua escola tem previsibilidade absoluta: as correções custam menos de R$ 0,03 via Gemini 2.5 Flash, e o modelo <strong>NUNCA</strong> utiliza redações para treinamento de IA de terceiros.
+                      Sua escola tem previsibilidade absoluta: custo previsível por correção, e as redações <strong>NUNCA</strong> são compartilhadas com terceiros.
                     </p>
                   </div>
 
@@ -1719,7 +1719,7 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
                       className="w-full py-3 px-4 rounded-xl bg-gray-100 dark:bg-white/10 hover:bg-gray-200 dark:hover:bg-white/20 text-gray-800 dark:text-gray-200 text-xs font-bold transition-all flex items-center justify-center gap-2"
                     >
                       <span className="material-icons-outlined text-sm text-primary">lock</span>
-                      Ver Diretrizes de Segurança da IA e Sigilo
+                      Ver Diretrizes de Segurança e Sigilo
                     </button>
                   </div>
                 </div>
@@ -1739,7 +1739,7 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
                   className="px-5 py-3 bg-primary text-white rounded-xl font-black text-xs uppercase tracking-widest hover:bg-primary/90 transition-all flex items-center justify-center gap-2 shrink-0 shadow-md shadow-primary/20"
                 >
                   <span className="material-icons-outlined text-base">add_a_photo</span>
-                  Corrigir Redação (IA)
+                  Corrigir Redação
                 </button>
               </div>
               {essays.length > 0 ? essays.map(essay => (
@@ -2216,7 +2216,7 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
               <div className="p-5 sm:p-8 border-b border-gray-100 dark:border-white/5 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
                 <div>
                   <h3 className="text-2xl font-black text-gray-900 dark:text-white tracking-tight">Nova Atividade</h3>
-                  <p className="text-gray-500 text-sm mt-1">Crie uma redação para seus alunos ou use a IA para gerar temas.</p>
+                  <p className="text-gray-500 text-sm mt-1">Crie uma redação para seus alunos ou gere temas automaticamente.</p>
                 </div>
                 <button
                   onClick={handleGenerateAI}
@@ -2228,7 +2228,7 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
                   ) : (
                     <span className="material-icons-outlined text-sm">auto_awesome</span>
                   )}
-                  {isGeneratingAI ? "Gerando..." : "Gerar com IA"}
+                  {isGeneratingAI ? "Gerando..." : "Gerar Tema"}
                 </button>
               </div>
 
@@ -2250,7 +2250,7 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
                   <textarea
                     value={newAssignment.baseText}
                     onChange={e => setNewAssignment({ ...newAssignment, baseText: e.target.value })}
-                    placeholder="Cole aqui o texto motivador ou deixe a IA gerar para você..."
+                    placeholder="Cole aqui o texto motivador ou gere automaticamente..."
                     className="w-full px-5 py-4 rounded-2xl bg-gray-50 dark:bg-white/5 border-none focus:border-primary/30 focus:bg-white dark:focus:bg-white/10 outline-none font-medium text-sm transition-all min-h-[150px] resize-none leading-relaxed"
                   />
                 </div>
@@ -2545,7 +2545,7 @@ const InstitutionDashboard: React.FC<InstitutionDashboardProps> = ({ initialTab 
 
               {selectedEssay.result?.generalComment && (
                 <div className="p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/20 border border-blue-100 dark:border-blue-900/40 space-y-1.5">
-                  <p className="text-[10px] font-black uppercase tracking-widest text-primary">Comentário Geral da Banca IA</p>
+                  <p className="text-[10px] font-black uppercase tracking-widest text-primary">Comentário Geral da Banca</p>
                   <p className="text-sm text-gray-700 dark:text-gray-200 leading-relaxed whitespace-pre-wrap">
                     {selectedEssay.result.generalComment}
                   </p>

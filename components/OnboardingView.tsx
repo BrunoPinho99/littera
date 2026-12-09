@@ -279,13 +279,13 @@ const OnboardingView: React.FC<OnboardingViewProps> = ({ onBack, onLogin }) => {
                 Cadastre sua escola em minutos
               </h1>
               <p className="text-sm lg:text-base opacity-80 leading-relaxed font-medium">
-                Correção de redações por I.A., gestão de turmas e relatórios completos. Tudo pronto para uso imediato.
+                Correção de redações, gestão de turmas e relatórios completos. Tudo pronto para uso imediato.
               </p>
 
               {/* Features */}
               <div className="space-y-3 mt-6">
                 {[
-                  { icon: 'bolt', text: 'Correção instantânea com Google Gemini' },
+                  { icon: 'bolt', text: 'Correção instantânea no padrão ENEM' },
                   { icon: 'shield', text: 'Dados seguros — LGPD compliant' },
                   { icon: 'trending_up', text: 'Relatórios de evolução por turma' },
                 ].map(({ icon, text }) => (

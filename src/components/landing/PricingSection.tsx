@@ -21,7 +21,7 @@ const PROPOSTA_ITEMS = [
 const IMPLEMENTACAO_ITEMS = [
   'Setup rápido das turmas e permissões',
   'Treinamento da equipe pedagógica',
-  'Início imediato das correções por IA',
+  'Início imediato das correções',
 ];
 
 interface HiringStepProps {
@@ -124,7 +124,7 @@ export const PricingSection: React.FC = () => {
           <HiringStep
             number="3"
             title="Implementação Guiada"
-            description="Colocamos sua operação para funcionar rápido, com equipe treinada e correções por IA desde o início."
+            description="Colocamos sua operação para funcionar rápido, com equipe treinada e correções desde o início."
             items={IMPLEMENTACAO_ITEMS}
             delay={0.16}
           />
